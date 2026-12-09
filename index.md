@@ -14,7 +14,7 @@ I hold a PhD in Economics from [CAEN-UFC](https://caen.ufc.br) and have a backgr
   justify-content: space-between;
   align-items: center;
   gap: 14px;
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   text-align: left;
 }
 
