@@ -3,7 +3,7 @@ layout: page
 title: "Welcome to my webpage!"
 ---
 
-I hold a PhD in Economics from [CAEN-UFC](https://caen.ufc.br). I have experience in the areas of Applied Macroeconomics and Econometrics and I have worked with microdata from different databases, mainly with regard to the Brazilian economy. I look for simple model solutions to real world problems.
+I hold a PhD in Economics from [CAEN-UFC](https://caen.ufc.br) and have a background in applied economics and econometrics. Much of my work on the Brazilian economy draws on microdata from a range of sources.
 
 **Research Interests**: Macroeconomics, Public Economics, Health Economics
 
